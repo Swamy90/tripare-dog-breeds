@@ -31,8 +31,8 @@ and clears them, and finishes by switching to light mode with the sun icon next 
 
 <img src="docs/images/demo.gif" width="250" alt="Screen recording of the app: dark list, search, breed details, swiping through the gallery, filters, then switching to light mode"/>
 
-The GIF is real time at 24 fps. For the full 60 fps recording, see
-[docs/images/demo.mp4](docs/images/demo.mp4) (80 s). It was recorded with production JS
+The GIF plays at real speed (24 fps). Pauses between steps are trimmed to about a second.
+For the full 60 fps recording, see [docs/images/demo.mp4](docs/images/demo.mp4) (60 s). It was recorded with production JS
 (`npx expo start --no-dev --minify`), so it reflects real scrolling performance and not dev-mode
 overhead. The walkthrough is scripted in [`.maestro/demo.yaml`](.maestro/demo.yaml). To
 re-record it, run `xcrun simctl io booted recordVideo demo.mov` while running

@@ -70,15 +70,6 @@ appId: host.exp.Exponent
     start: 50%, 35%
     end: 50%, 80%
     duration: 1800
-- runFlow:
-    when:
-      notVisible:
-        id: "tab-Gallery"
-    commands:
-      - scrollUntilVisible:
-          element:
-            id: "tab-Gallery"
-          direction: UP
 
 # Gallery: bring the photo and its credit into view, then swipe through every photo
 - tapOn:
