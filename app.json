@@ -1,15 +1,18 @@
 {
   "expo": {
-    "name": "tripare-dog-breeds",
+    "name": "Dog Breeds",
     "slug": "tripare-dog-breeds",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "scheme": "dogbreeds",
+    "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "ai.tripare.dogbreeds"
     },
     "android": {
+      "package": "ai.tripare.dogbreeds",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -20,6 +23,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-router", "expo-sqlite", "expo-image"],
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
