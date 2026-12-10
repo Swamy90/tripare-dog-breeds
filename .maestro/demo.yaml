@@ -1,0 +1,139 @@
+# Paced walkthrough used to record docs/images/demo.gif (README "Demo" section).
+# Not an assertion test: see critical-flow.yaml for that.
+# - Only slow, forward scrolls: the search box and header stay on screen, so the list never
+#   needs scrolling back (an extra downward drag at the top would trigger pull-to-refresh).
+# - Swipes through every gallery photo so each attribution is shown.
+# - One theme switch, dark (default) → light, at the very end.
+# Record against production JS for realistic frame rates:
+#   npx expo start --no-dev --minify
+#   xcrun simctl io booted recordVideo --codec=h264 demo.mov &  maestro test .maestro/demo.yaml
+appId: host.exp.Exponent
+---
+- launchApp:
+    appId: "${typeof APP_ID === 'undefined' ? 'host.exp.Exponent' : APP_ID}"
+- openLink: "exp://127.0.0.1:${typeof PORT === 'undefined' ? '8081' : PORT}?__expo_disable_fab=1&__expo_disable_onboarding=1"
+- extendedWaitUntil:
+    visible:
+      id: "breed-row-Australian Cattle Dog"
+    timeout: 60000
+# Start from the default dark theme even if a previous run ended in light.
+- runFlow:
+    when:
+      visible: "Switch to dark theme"
+    commands:
+      - tapOn:
+          id: "theme-toggle"
+- waitForAnimationToEnd:
+    timeout: 1500
+
+# Browse the grouped list (forward only)
+- swipe:
+    start: 50%, 80%
+    end: 50%, 30%
+    duration: 1800
+- swipe:
+    start: 50%, 80%
+    end: 50%, 30%
+    duration: 1800
+- waitForAnimationToEnd:
+    timeout: 1000
+
+# Search by an alternate name (other_names)
+- tapOn:
+    id: "search-input"
+- inputText: "monkey terrier"
+- extendedWaitUntil:
+    visible:
+      id: "breed-row-Affenpinscher"
+    timeout: 5000
+- hideKeyboard
+- waitForAnimationToEnd:
+    timeout: 1000
+- tapOn:
+    id: "breed-row-Affenpinscher"
+- waitForAnimationToEnd:
+    timeout: 2000
+
+# Details: Overview (as opened) → Traits
+- tapOn:
+    id: "tab-Traits"
+- waitForAnimationToEnd:
+    timeout: 1500
+- swipe:
+    start: 50%, 80%
+    end: 50%, 35%
+    duration: 1800
+- waitForAnimationToEnd:
+    timeout: 1500
+# One matching swipe back up to the tabs
+- swipe:
+    start: 50%, 35%
+    end: 50%, 80%
+    duration: 1800
+- runFlow:
+    when:
+      notVisible:
+        id: "tab-Gallery"
+    commands:
+      - scrollUntilVisible:
+          element:
+            id: "tab-Gallery"
+          direction: UP
+
+# Gallery: bring the photo and its credit into view, then swipe through every photo
+- tapOn:
+    id: "tab-Gallery"
+- waitForAnimationToEnd:
+    timeout: 1500
+- swipe:
+    start: 50%, 80%
+    end: 50%, 42%
+    duration: 1600
+- waitForAnimationToEnd:
+    timeout: 1000
+- repeat:
+    times: 8
+    commands:
+      # Coordinates, not `from: id`: a horizontal list reports its full content width as its
+      # bounds on iOS, so an element-based swipe lands off-screen.
+      - swipe:
+          start: 85%, 63%
+          end: 15%, 63%
+          duration: 450
+      - waitForAnimationToEnd:
+          timeout: 1200
+- tapOn: "Breeds"
+- waitForAnimationToEnd:
+    timeout: 1000
+
+# Filters: Toy + small + hypoallergenic
+- tapOn:
+    id: "search-input"
+- eraseText: 30
+- hideKeyboard
+- tapOn:
+    id: "open-filters"
+- waitForAnimationToEnd:
+    timeout: 1000
+- tapOn:
+    id: "filter-group-Toy"
+- tapOn:
+    id: "filter-size-small"
+- tapOn:
+    id: "filter-hypo-yes"
+- waitForAnimationToEnd:
+    timeout: 1000
+- tapOn:
+    id: "apply-filters"
+- waitForAnimationToEnd:
+    timeout: 2500
+- tapOn:
+    id: "clear-filters"
+- waitForAnimationToEnd:
+    timeout: 1500
+
+# One theme switch: dark → light
+- tapOn:
+    id: "theme-toggle"
+- waitForAnimationToEnd:
+    timeout: 3000

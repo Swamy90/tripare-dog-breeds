@@ -1,0 +1,21 @@
+appId: host.exp.Exponent
+---
+- launchApp:
+    appId: "${typeof APP_ID === 'undefined' ? 'host.exp.Exponent' : APP_ID}"
+- openLink: "exp://127.0.0.1:${typeof PORT === 'undefined' ? '8081' : PORT}?__expo_disable_fab=1&__expo_disable_onboarding=1"
+- extendedWaitUntil:
+    visible:
+      id: "breed-row-Australian Cattle Dog"
+    timeout: 60000
+- swipe:
+    start: 50%, 35%
+    end: 50%, 85%
+    duration: 600
+- extendedWaitUntil:
+    visible: "Couldn't load 2 of 6 pages.*"
+    timeout: 30000
+- assertVisible:
+    id: "breed-row-Australian Cattle Dog"
+- assertVisible:
+    id: "sync-retry"
+- takeScreenshot: docs/images/partial-failure

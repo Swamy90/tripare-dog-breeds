@@ -1,0 +1,71 @@
+appId: host.exp.Exponent
+---
+- launchApp:
+    appId: "${typeof APP_ID === 'undefined' ? 'host.exp.Exponent' : APP_ID}"
+- openLink: "exp://127.0.0.1:${typeof PORT === 'undefined' ? '8081' : PORT}?__expo_disable_fab=1&__expo_disable_onboarding=1"
+- extendedWaitUntil:
+    visible:
+      id: "breed-row-Australian Cattle Dog"
+    timeout: 60000
+
+- tapOn:
+    id: "search-input"
+- inputText: "monkey terrier"
+- extendedWaitUntil:
+    visible:
+      id: "breed-row-Affenpinscher"
+    timeout: 5000
+- hideKeyboard
+- tapOn:
+    id: "breed-row-Affenpinscher"
+
+- assertVisible: "Vital stats"
+- tapOn:
+    id: "tab-Traits"
+- assertVisible: "Good with children"
+- scrollUntilVisible:
+    element: "Temperament"
+    direction: DOWN
+- scrollUntilVisible:
+    element:
+      id: "tab-Gallery"
+    direction: UP
+- tapOn:
+    id: "tab-Gallery"
+- scrollUntilVisible:
+    element: "Photo credit"
+    direction: DOWN
+- assertVisible:
+    text: "License: .*"
+- runFlow:
+    when:
+      platform: iOS
+    commands:
+      - tapOn: "Breeds"
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - back
+
+- tapOn:
+    id: "search-input"
+- eraseText: 30
+- hideKeyboard
+- tapOn:
+    id: "open-filters"
+- tapOn:
+    id: "filter-group-Toy"
+- tapOn:
+    id: "filter-hypo-yes"
+- tapOn:
+    id: "apply-filters"
+- assertVisible: "Toy"
+- assertVisible:
+    id: "clear-filters"
+- assertNotVisible:
+    id: "breed-row-Australian Cattle Dog"
+- tapOn:
+    id: "clear-filters"
+- assertVisible:
+    id: "breed-row-Australian Cattle Dog"

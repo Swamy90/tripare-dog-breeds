@@ -1,0 +1,69 @@
+appId: host.exp.Exponent
+---
+- launchApp
+- openLink: "exp://127.0.0.1:${typeof PORT === 'undefined' ? '8081' : PORT}?__expo_disable_fab=1&__expo_disable_onboarding=1"
+- extendedWaitUntil:
+    visible:
+      id: "breed-row-Australian Cattle Dog"
+    timeout: 60000
+- waitForAnimationToEnd
+# The app is dark by default and remembers the header toggle, so set the theme in-app
+# (the simulator's own appearance no longer decides it).
+- runFlow:
+    when:
+      true: ${MODE == 'light'}
+      visible: "Switch to light theme"
+    commands:
+      - tapOn:
+          id: "theme-toggle"
+- runFlow:
+    when:
+      true: ${MODE == 'dark'}
+      visible: "Switch to dark theme"
+    commands:
+      - tapOn:
+          id: "theme-toggle"
+- waitForAnimationToEnd
+- takeScreenshot: docs/images/list-${MODE}
+- runFlow:
+    when:
+      true: ${MODE == 'light'}
+    commands:
+      - tapOn:
+          id: "open-filters"
+      - tapOn:
+          id: "filter-group-Toy"
+      - tapOn:
+          id: "filter-size-small"
+      - tapOn:
+          id: "filter-hypo-yes"
+      - takeScreenshot: docs/images/filters-sheet
+      - tapOn:
+          id: "apply-filters"
+      - waitForAnimationToEnd
+      - takeScreenshot: docs/images/list-filtered
+      - tapOn:
+          id: "breed-row-Affenpinscher"
+      - waitForAnimationToEnd
+      - takeScreenshot: docs/images/detail-overview
+      - tapOn:
+          id: "tab-Traits"
+      - swipe:
+          direction: UP
+          duration: 400
+      - takeScreenshot: docs/images/detail-traits
+      - scrollUntilVisible:
+          element:
+            id: "tab-Gallery"
+          direction: UP
+      - tapOn:
+          id: "tab-Gallery"
+      - waitForAnimationToEnd
+      - scrollUntilVisible:
+          element: "Photo credit"
+          direction: DOWN
+          centerElement: true
+      - takeScreenshot: docs/images/detail-gallery
+      - tapOn: "Breeds"
+      - tapOn:
+          id: "clear-filters"

@@ -1,0 +1,615 @@
+[
+ {
+  "id": "036feed0-da8a-42c9-ab9a-57449b530b13",
+  "type": "breed",
+  "attributes": {
+   "name": "Affenpinscher",
+   "description": "The Affenpinscher is a small and playful breed of dog that was originally bred in Germany for hunting small game. They are intelligent, energetic, and affectionate, and make excellent companion dogs.",
+   "life": {
+    "max": 16,
+    "min": 14
+   },
+   "male_weight": {
+    "max": 6,
+    "min": 4
+   },
+   "female_weight": {
+    "max": 6,
+    "min": 4
+   },
+   "hypoallergenic": true,
+   "male_height": {
+    "max": 29,
+    "min": 23
+   },
+   "female_height": {
+    "max": 29,
+    "min": 23
+   },
+   "origin": {
+    "era": "17th century",
+    "region": "Central Europe",
+    "country": "Germany"
+   },
+   "coat": {
+    "type": "wire",
+    "colors": [
+     "black",
+     "gray",
+     "silver",
+     "red",
+     "black and tan"
+    ],
+    "length": "short"
+   },
+   "traits": {
+    "energy": 3,
+    "barking": 3,
+    "drooling": 1,
+    "grooming": 3,
+    "shedding": 2,
+    "temperament": [
+     "confident",
+     "curious",
+     "stubborn",
+     "playful",
+     "alert",
+     "mischievous"
+    ],
+    "trainability": 3,
+    "good_with_dogs": 3,
+    "exercise_minutes": 30,
+    "apartment_friendly": 5,
+    "good_with_children": 3,
+    "good_with_strangers": 2
+   },
+   "other_names": [
+    "Monkey Terrier",
+    "Affen",
+    "Diablotin Moustachu"
+   ],
+   "recognized_by": [
+    "AKC",
+    "FCI",
+    "UKC",
+    "KC",
+    "CKC",
+    "ANKC",
+    "NZKC"
+   ],
+   "sources": [
+    {
+     "url": "https://images.akc.org/pdf/breeds/standards/Affenpinscher.pdf",
+     "title": "Official Standard of the Affenpinscher (AKC)"
+    },
+    {
+     "url": "https://www.ukcdogs.com/docs/breeds/affenpinscher-breed-standard.pdf",
+     "title": "AFFENPINSCHER Official UKC Breed Standard"
+    },
+    {
+     "url": "https://brit-petfood.com/en/breed-catalog/pinscher-and-schanuzer-molossoid-breeds-swiss-mountain-and-cattle-dogs/affenpinscher",
+     "title": "Affenpinscher \u2013 FCI Group II breed catalog"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Affenpinscher",
+     "title": "Affenpinscher - Wikipedia"
+    },
+    {
+     "url": "https://www.akc.org/expert-advice/dog-breeds/affenpinscher-history/",
+     "title": "Affenpinscher History: Where the Breed Originated"
+    }
+   ],
+   "images": [
+    {
+     "id": "1861dc37-a00b-4e34-b9b8-8c03b6e58b61",
+     "url": "https://images.dogapi.dog/01v98q4ttqulz609aw8r5h8i1g44",
+     "thumb": "https://images.dogapi.dog/zpwegcab6hzq09q0eyl8oxf66lve",
+     "medium": "https://images.dogapi.dog/f57sae5b2xqi6pxdq6r8tw1h4c8t",
+     "large": "https://images.dogapi.dog/21mg55zlym6nq3o6cm56v0itkdad",
+     "attribution": {
+      "author": "Futurebreak",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "wikimedia_commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Affenpinscher_breed.jpg"
+     }
+    },
+    {
+     "id": "add89f7d-2d3c-4e45-9752-8691c2ed5324",
+     "url": "https://images.dogapi.dog/6yxkty9uxjqu88oaatkeh61gudor",
+     "thumb": "https://images.dogapi.dog/lb77ge24lydsghqozajjik9fyw8u",
+     "medium": "https://images.dogapi.dog/t78mfk32frxrfsr9hipqqtfnj4zc",
+     "large": "https://images.dogapi.dog/wtkz5owjefxeuylfeag1gmf43pqb",
+     "attribution": {
+      "author": "Kristy May for Pets Advisor www.petful.com - Uploaded at Petful",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "wikimedia_commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Westminster_Kennel_Club_Dog_Show-_Affenpinscher_Joey_aka_GCH_Banana_Joe_V_Tani_Kazari_(8471258772).jpg"
+     }
+    }
+   ]
+  },
+  "relationships": {
+   "group": {
+    "data": {
+     "id": "f56dc4b1-ba1a-4454-8ce2-bd5d41404a0c",
+     "type": "group"
+    }
+   }
+  }
+ },
+ {
+  "id": "e7e99424-d514-4b56-9f0c-05736f6dd22d",
+  "type": "breed",
+  "attributes": {
+   "name": "Akita",
+   "description": "The Akita is a large, muscular dog breed that originated in Japan. They are known for their loyalty and courage.",
+   "life": {
+    "max": 14,
+    "min": 10
+   },
+   "male_weight": {
+    "max": 60,
+    "min": 35
+   },
+   "female_weight": {
+    "max": 50,
+    "min": 35
+   },
+   "hypoallergenic": false,
+   "male_height": {
+    "max": 71,
+    "min": 66
+   },
+   "female_height": {
+    "max": 66,
+    "min": 61
+   },
+   "origin": {
+    "era": "17th-19th century",
+    "region": "Akita Prefecture",
+    "country": "Japan"
+   },
+   "coat": {
+    "type": "double",
+    "colors": [
+     "red",
+     "fawn",
+     "sesame",
+     "brindle",
+     "white",
+     "pinto"
+    ],
+    "length": "medium"
+   },
+   "traits": {
+    "energy": 3,
+    "barking": 2,
+    "drooling": 2,
+    "grooming": 3,
+    "shedding": 5,
+    "temperament": [
+     "dignified",
+     "courageous",
+     "alert",
+     "responsive",
+     "loyal",
+     "reserved with strangers"
+    ],
+    "trainability": 3,
+    "good_with_dogs": 1,
+    "exercise_minutes": 60,
+    "apartment_friendly": 2,
+    "good_with_children": 3,
+    "good_with_strangers": 2
+   },
+   "other_names": [
+    "Akita Inu",
+    "Japanese Akita",
+    "American Akita",
+    "Akita Ken",
+    "Great Japanese Dog"
+   ],
+   "recognized_by": [
+    "AKC",
+    "FCI",
+    "UKC",
+    "KC",
+    "CKC",
+    "ANKC",
+    "NZKC"
+   ],
+   "sources": [
+    {
+     "url": "https://images.akc.org/pdf/breeds/standards/Akita.pdf",
+     "title": "Official Standard of the Akita (AKC)"
+    },
+    {
+     "url": "https://www.akitaclub.org/akc-akita-standard/",
+     "title": "AKC Akita Standard - Akita Club of America"
+    },
+    {
+     "url": "https://showsightmagazine.com/dog-breeds/akita/",
+     "title": "Akita Dog Breed and Characteristics"
+    },
+    {
+     "url": "https://www.lancasterpuppies.com/dog-breeds/american-akita/",
+     "title": "Akita Dogs Breed - Information, Temperament, Size & Price"
+    },
+    {
+     "url": "https://www.chewy.com/education/dog-breeds/akita",
+     "title": "Akita Breed: Characteristics, Care & Photos | Chewy"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Akita_(dog_breed)",
+     "title": "Akita (dog breed) - Wikipedia"
+    }
+   ],
+   "images": [
+    {
+     "id": "bf3d54f2-f179-4760-8da6-8b9b1751ea0c",
+     "url": "https://images.dogapi.dog/5mxmtopo6d1j31c2fdzpj3ly9ci4",
+     "thumb": "https://images.dogapi.dog/s38hdktq86v1yvdc0yywdqr38lfj",
+     "medium": "https://images.dogapi.dog/y8ocwzrrb8x045bow6r9l9rsd2rc",
+     "large": "https://images.dogapi.dog/gm1pcg0vbtzer9ih4xcrmgkzzf80",
+     "attribution": {
+      "author": "Jon Cano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia_commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Akita_Inu_Face_Daiju.jpg"
+     }
+    },
+    {
+     "id": "0eb0fe6a-e6ea-461b-8b82-a6c494f755c8",
+     "url": "https://images.dogapi.dog/3rwrr11qvq3a5umd9hycns3wzf9x",
+     "thumb": "https://images.dogapi.dog/81vod131huhi1amtuz42v2qa4yhf",
+     "medium": "https://images.dogapi.dog/pnw8dtsqigv6u4k29h7v5q7bfnue",
+     "large": "https://images.dogapi.dog/vnjejxkddlnnouf2lms4gse0w5pb",
+     "attribution": {
+      "author": "Adventurous36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia_commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Akita_Inu_20191115-143723-1.jpg"
+     }
+    }
+   ]
+  },
+  "relationships": {
+   "group": {
+    "data": {
+     "id": "56081cf0-fdf2-4114-9bf7-23a3f5b6af91",
+     "type": "group"
+    }
+   }
+  }
+ },
+ {
+  "id": "406e8454-d350-4187-9788-6d857ee52e06",
+  "type": "breed",
+  "attributes": {
+   "name": "Bavarian Mountain Scent Hound",
+   "description": "The Bavarian Mountain Scent Hound is a medium-sized breed of dog that was originally bred in Germany for hunting small game. They are intelligent, energetic, and determined, and make excellent hunting dogs.",
+   "life": {
+    "max": 15,
+    "min": 12
+   },
+   "male_weight": {
+    "max": 30,
+    "min": 20
+   },
+   "female_weight": {
+    "max": 30,
+    "min": 20
+   },
+   "hypoallergenic": false,
+   "male_height": {},
+   "female_height": {},
+   "origin": {},
+   "coat": {},
+   "traits": {},
+   "other_names": [],
+   "recognized_by": [],
+   "sources": [],
+   "images": [
+    {
+     "id": "a5d95f97-0af2-4146-8eda-57c5e2707eb6",
+     "url": "https://images.dogapi.dog/ha10jqhr1g3x1p663p0nwgyv2myh",
+     "thumb": "https://images.dogapi.dog/eyfqjtlxk3j7ct1tbm82rp1f1m5j",
+     "medium": "https://images.dogapi.dog/3ljww2e0kp1siefra6f6iz4zhsb0",
+     "large": "https://images.dogapi.dog/18de6euxz2v3nsw31hypqh74i68m",
+     "attribution": {
+      "author": "Ralf Lotys (Sicherlich)",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "source": "wikimedia_commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2005-09_Zoran_1.jpg"
+     }
+    },
+    {
+     "id": "1ce60e1d-37e8-4556-aa6e-128eb5d25e1d",
+     "url": "https://images.dogapi.dog/e2xn50gaebtlutyyjg9tu0is9yy4",
+     "thumb": "https://images.dogapi.dog/bji9zrrdco9sdro9umpdb8d55lys",
+     "medium": "https://images.dogapi.dog/twgtnhaczazk3h53eentomo50lim",
+     "large": "https://images.dogapi.dog/oksv1puaula4ylrb0dlkd2tfoyui",
+     "attribution": {
+      "author": "Ralf Lotys (Sicherlich)",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "source": "wikimedia_commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2005-09_Zoran_3.jpg"
+     }
+    }
+   ]
+  },
+  "relationships": {
+   "group": {
+    "data": {
+     "id": "8000793f-a1ae-4ec4-8d55-ef83f1f644e5",
+     "type": "group"
+    }
+   }
+  }
+ },
+ {
+  "id": "092dae18-86f4-4b41-a3f8-f57fab2f6f2c",
+  "type": "breed",
+  "attributes": {
+   "name": "Chihuahua",
+   "description": "The Chihuahua is a small, energetic breed that is known for its intelligence, loyalty, and big personality. This breed is native to Mexico, where it was originally kept as a companion and lapdog.",
+   "life": {
+    "max": 16,
+    "min": 14
+   },
+   "male_weight": {
+    "max": 3,
+    "min": 1
+   },
+   "female_weight": {
+    "max": 3,
+    "min": 1
+   },
+   "hypoallergenic": false,
+   "male_height": {
+    "max": 23,
+    "min": 15
+   },
+   "female_height": {
+    "max": 23,
+    "min": 15
+   },
+   "origin": {
+    "region": "State of Chihuahua",
+    "country": "Mexico"
+   },
+   "coat": {
+    "type": "smooth",
+    "length": "short"
+   },
+   "traits": {
+    "energy": 3,
+    "barking": 5,
+    "drooling": 1,
+    "grooming": 2,
+    "shedding": 3,
+    "temperament": [
+     "graceful",
+     "alert",
+     "swift-moving",
+     "saucy",
+     "terrier-like",
+     "devoted"
+    ],
+    "trainability": 3,
+    "good_with_dogs": 3,
+    "exercise_minutes": 30,
+    "apartment_friendly": 5,
+    "good_with_children": 2,
+    "good_with_strangers": 2
+   },
+   "other_names": [
+    "Chihuahue\u00f1o"
+   ],
+   "recognized_by": [
+    "AKC",
+    "FCI",
+    "UKC",
+    "KC",
+    "CKC",
+    "ANKC",
+    "NZKC"
+   ],
+   "sources": [
+    {
+     "url": "https://chihuahuahowefarms.com/akc-chihuahua-standards/",
+     "title": "AKC Chihuahua Standards"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Chihuahua_(dog_breed)",
+     "title": "Chihuahua (dog breed) - Wikipedia"
+    },
+    {
+     "url": "https://www.petchidog.com/chihuahua-weight",
+     "title": "Chihuahua Size and Weight"
+    },
+    {
+     "url": "https://showsightmagazine.com/dog-breeds/chihuahua/",
+     "title": "Chihuahua Dog Breed and Characteristics"
+    }
+   ],
+   "images": [
+    {
+     "id": "c75cf715-3050-4e96-b4d1-859957bae93f",
+     "url": "https://images.dogapi.dog/atrpgapeg76bmff4lr4jqt1akpo7",
+     "thumb": "https://images.dogapi.dog/kgans8ctlpda8vtu5msggqe27610",
+     "medium": "https://images.dogapi.dog/iu6uxabgzvp9vxb483ltv01lciod",
+     "large": "https://images.dogapi.dog/ttz9xsohqt283gc8tb6fc1kl9ey4",
+     "attribution": {
+      "author": "Caterinarufo",
+      "license": "Public domain",
+      "license_url": null,
+      "source": "wikimedia_commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Standard_razza_chihuahua.jpg"
+     }
+    },
+    {
+     "id": "e3c51dfa-2387-463f-9856-a6471ef4ccc2",
+     "url": "https://images.dogapi.dog/ddjmk1jijs551f11kdpufmk3el1z",
+     "thumb": "https://images.dogapi.dog/936vsicys3w1epw9wyfi2e4w2izv",
+     "medium": "https://images.dogapi.dog/1gqlgs0ey9oznksjrrnidi92m1f8",
+     "large": "https://images.dogapi.dog/xexiny1gcfxwdtc47hbd2qelokjj",
+     "attribution": {
+      "author": "Kobethechi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia_commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3B3F4948-4AFF-4C736FAD5353643Ckobe.jpg"
+     }
+    }
+   ]
+  },
+  "relationships": {
+   "group": {
+    "data": {
+     "id": "f56dc4b1-ba1a-4454-8ce2-bd5d41404a0c",
+     "type": "group"
+    }
+   }
+  }
+ },
+ {
+  "id": "6c12d646-c06e-47ae-b322-998b737f54c1",
+  "type": "breed",
+  "attributes": {
+   "name": "Glen of Imaal Terrier",
+   "description": "The Glen of Imaal Terrier is a small to medium-sized terrier that was historically used for hunting small game. It is an active and intelligent breed that is loyal and friendly. The Glen of Imaal Terrier stands between 12-14 inches at the shoulder and has a long, wiry coat that can come in various colors.",
+   "life": {
+    "max": 15,
+    "min": 10
+   },
+   "male_weight": {
+    "max": 16,
+    "min": 14
+   },
+   "female_weight": {
+    "max": 16,
+    "min": 14
+   },
+   "hypoallergenic": false,
+   "male_height": {
+    "max": 36,
+    "min": 32
+   },
+   "female_height": {},
+   "origin": {
+    "era": "19th century or earlier",
+    "region": "Glen of Imaal, County Wicklow",
+    "country": "Ireland"
+   },
+   "coat": {
+    "type": "double",
+    "colors": [
+     "wheaten",
+     "blue",
+     "brindle"
+    ],
+    "length": "medium"
+   },
+   "traits": {
+    "energy": 3,
+    "barking": 2,
+    "drooling": 1,
+    "grooming": 3,
+    "shedding": 2,
+    "temperament": [
+     "gamely",
+     "steady",
+     "docile",
+     "spirited",
+     "loyal",
+     "silent worker"
+    ],
+    "trainability": 3,
+    "good_with_dogs": 3,
+    "exercise_minutes": 45,
+    "apartment_friendly": 3,
+    "good_with_children": 4,
+    "good_with_strangers": 3
+   },
+   "other_names": [
+    "Irish Glen of Imaal Terrier",
+    "Wicklow Terrier",
+    "Glen",
+    "Glennie"
+   ],
+   "recognized_by": [
+    "AKC",
+    "FCI",
+    "UKC",
+    "KC"
+   ],
+   "sources": [
+    {
+     "url": "https://www.glens.org/standard.html",
+     "title": "Official Standard of the Glen of Imaal Terrier"
+    },
+    {
+     "url": "https://images.akc.org/pdf/breeds/standards/GlenofImaalTerrier.pdf",
+     "title": "Official Standard of the Glen of Imaal Terrier (AKC PDF)"
+    },
+    {
+     "url": "https://www.ukcdogs.com/glen-of-imaal-terrier",
+     "title": "Breed Standards: Glen of Imaal Terrier | United Kennel Club (UKC)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Glen_of_Imaal_Terrier",
+     "title": "Glen of Imaal Terrier - Wikipedia"
+    },
+    {
+     "url": "https://www.petmd.com/dog/breeds/glen-imaal-terrier",
+     "title": "Glen of Imaal Terrier Dog Breed Health and Care | PetMD"
+    }
+   ],
+   "images": [
+    {
+     "id": "24487482-4d39-4a75-b9af-9698b302217b",
+     "url": "https://images.dogapi.dog/llgr54i9wuas64ymelxc349o0c70",
+     "thumb": "https://images.dogapi.dog/i9zrm2g0ykyu8ym3dzg7z0ijinix",
+     "medium": "https://images.dogapi.dog/mnjvxvfipi3jjkw84t01lvt1i6e9",
+     "large": "https://images.dogapi.dog/2l7dd6p7i6ocfmsqyktnz4ylh4pl",
+     "attribution": {
+      "author": "Kindall at English Wikipedia",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "wikimedia_commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wheaten_glen_of_imaal.jpg"
+     }
+    },
+    {
+     "id": "ebcc0160-d516-481c-9fcc-e1998a16d7e1",
+     "url": "https://images.dogapi.dog/uv87v9sbur0qzfe531clzngfxj0o",
+     "thumb": "https://images.dogapi.dog/fb7le9po8xd704ucfdwnzrlh8hm5",
+     "medium": "https://images.dogapi.dog/3dnnl014j2w9odwgjkfe1pnfylgc",
+     "large": "https://images.dogapi.dog/bs62dysor7qfv03k0kn9478znms1",
+     "attribution": {
+      "author": "photo by Scoo",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "wikimedia_commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adult_Glen_of_Imaal_terrier.jpg"
+     }
+    }
+   ]
+  },
+  "relationships": {
+   "group": {
+    "data": {
+     "id": "1bbf373b-1937-4e73-9863-45385daa4979",
+     "type": "group"
+    }
+   }
+  }
+ }
+]
